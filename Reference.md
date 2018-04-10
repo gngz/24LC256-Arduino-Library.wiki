@@ -19,3 +19,9 @@ Returns true, if 24LC256 chip is detectable on the i2c bus.
 **Parameters:** _int_ address - Address of memory cell, _byte_ data - Information to write into the memory    
 Writes a byte into eeprom cell address.  
 Returns _WRITE_SUCESS_ or _WRITE_ERROR_.
+
+# int8_t writePage(int address,int size, byte *buffer);
+
+# byte readByte(int address);
+
+# int readPage(int address,int size, byte *buffer);

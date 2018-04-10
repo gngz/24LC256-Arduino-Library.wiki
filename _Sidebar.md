@@ -1,5 +1,7 @@
 * [Home](https://github.com/gngz/24LC256-Arduino-Library/wiki)
 * [Installation](https://github.com/gngz/24LC256-Arduino-Library/wiki/How-to-install-the-library%3F)
 * [Functions](https://github.com/gngz/24LC256-Arduino-Library/wiki/Functions)
-  * [WritePage](#)
+  * [E24LC256(byte address)](https://github.com/gngz/24LC256-Arduino-Library/wiki/Functions#e24lc256byte-address)
+  * [bool detect()](https://github.com/gngz/24LC256-Arduino-Library/wiki/Functions#bool-detect)
+  * [int8_t writeByte(int address, byte data)](https://github.com/gngz/24LC256-Arduino-Library/wiki/Functions#int8_t-writebyteint-address-byte-data)
 * [License](https://github.com/gngz/24LC256-Arduino-Library/blob/master/LICENSE)
